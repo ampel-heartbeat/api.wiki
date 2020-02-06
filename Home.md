@@ -6,7 +6,7 @@ There are two methods.
 Takes in a JSON object in the body with form:
 ```json
 {
-    url: "..."
+    "url": "..."
 }
 ```
 
@@ -14,7 +14,7 @@ Takes in a JSON object in the body with form:
 Will return a JSON object with the url:
 ```json
 {
-    url: "..."
+    "url": "..."
 }
 ```
 
